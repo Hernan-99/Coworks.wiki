@@ -7,4 +7,4 @@
 - [Hernán Sánchez](https://github.com/Hernan-99)
 
 # Producto 📱
-App móvil para Android que ofrece a usuarios la capacidad de reproducir, explorar y descubrir nuevas canciones, y disfrutar de una experiencia auditiva adaptada a sus preferencias.
+App móvil para Android que ofrece a usuarios la posibilidad de reservar, explorar y descubrir nuevos espacios de coworking, para tener una experiencia de trabajo confortable de acuerdo a sus preferencias.
