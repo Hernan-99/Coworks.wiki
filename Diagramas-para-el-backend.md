@@ -1,5 +1,5 @@
 # Casos de uso
-![casos_de_uso](https://github.com/Hernan-99/Lyrics/assets/71422326/4efd3111-6eb9-4d88-8b54-e5a2715ac112)
+![casos_de_uso](https://github.com/Hernan-99/Coworks/assets/71422326/ecd8bd86-32ef-4102-8cdf-24a5bf3bb7cf)
 
 # DER
 ![DER](https://github.com/Hernan-99/Lyrics/assets/71422326/dd70ffa6-c356-46da-8895-7b2ce1860f40)
