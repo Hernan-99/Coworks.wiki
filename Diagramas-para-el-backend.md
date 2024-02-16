@@ -10,3 +10,4 @@
 ![modelo_relacional](https://github.com/Hernan-99/Coworks/assets/71422326/9edf49de-1afe-42ee-a264-2502aa4f6463)
 
 # Diagrama de clases
+![diagrama_de_clases](https://github.com/Hernan-99/Coworks/assets/71422326/eb637893-1d30-4021-a304-df785463369d)
